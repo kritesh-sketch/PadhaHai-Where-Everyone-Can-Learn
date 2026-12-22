@@ -1,7 +1,7 @@
 import { Router } from "express";
 
-import authenticate from "../middleware/auth.middleware.js";
-import { authorizeRoles } from "../middleware/role.middleware.js";
+import authenticate from "../../middleware/auth.middleware.js";
+import { authorizeRoles } from "../../common/middlewares/role.middleware.js";
 
 import {
   enrollInCourse,
@@ -16,7 +16,7 @@ import {
   deleteEnrollment,
   checkCourseEnrollment,
   getEnrollmentStatus,
-} from "../modules/enrollments/enrollment.controller.js";
+} from "../../modules/enrollments/enrollment.controller.js";
 
 const enrollmentRouter = Router();
 

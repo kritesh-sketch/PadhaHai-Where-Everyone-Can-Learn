@@ -1,8 +1,7 @@
 import { Router } from "express";
 
-import authenticate from "../../common/middleware/auth.middleware.js";
-import { authorizeRoles } from "../../common/middleware/role.middleware.js";
-
+import authenticate from "../../common/middlewares/auth.middleware.js";
+import { authorizeRoles } from "../../common/middlewares/role.middleware.js";
 import {
   getCourseLessons,
   getModuleLessons,
@@ -19,7 +18,7 @@ import {
   publishLesson,
   unpublishLesson,
   reorderLessons,
-} from "./lesson.controller.js";
+} from "../../modules/lessons/lesson.controller.js";
 
 const lessonRouter = Router();
 

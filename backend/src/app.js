@@ -2,12 +2,12 @@ import cookieParser from "cookie-parser";
 import express from "express";
 
 import authRouter from "./routes/auth.routes.js";
-import enrollmentRouter from "./modules/enrollments/enrollment.route.js";
+import enrollmentRoutes from "./routes/learner/enrollment.routes.js";
 import adminRouter from "./routes/admin.routes.js";
 import catalogRouter from "./routes/catalog.routes.js";
 import instructorRouter from "./routes/instructor.routes.js";
 import studentRouter from "./routes/learner.routes.js";
-import progressRouter from "./routes/progress.routes.js";
+import progressRouter from "./routes/learner/progress.routes.js";
 import userRouter from "./routes/user.routes.js";
 import homeRouter from "./routes/home.routes.js";
 
