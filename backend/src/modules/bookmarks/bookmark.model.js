@@ -30,6 +30,6 @@ const bookmarkSchema = new mongoose.Schema(
 // Prevent duplicate bookmarks
 bookmarkSchema.index({ user: 1, targetType: 1, targetId: 1 }, { unique: true });
 
-const bookmarkModel = mongoose.model("Course", bookmarkSchema);
+const bookmarkModel = mongoose.model("Bookmark", bookmarkSchema);
 
 export default bookmarkModel;
